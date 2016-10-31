@@ -4,8 +4,7 @@ Packages are easy to create by hand or with tools like catkin_create_pkg. A ROS 
 We can discuss the use of each folder as follows:
 
 
-
-• config: All configuration files that are used in this ROS package are kept in this folder. This folder is created by the user and is a common practice to name the folder config to keep the configuration files in it.
+* config: All configuration files that are used in this ROS package are kept in this folder. This folder is created by the user and is a common practice to name the folder config to keep the configuration files in it.
 
 
 • include/package_name: This folder consists of headers and libraries that we need to use inside the package.
